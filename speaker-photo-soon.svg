@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="The speaker will choose a suitable photo soon">
+  <circle cx="240" cy="240" r="240" fill="#B8613F"/>
+  <text x="240" y="240" fill="#FFFFFF" font-family="Raleway, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="500" text-anchor="middle">
+    <tspan x="240" dy="-66">The speaker</tspan>
+    <tspan x="240" dy="48">will choose</tspan>
+    <tspan x="240" dy="48">a suitable</tspan>
+    <tspan x="240" dy="48">photo soon</tspan>
+  </text>
+</svg>
